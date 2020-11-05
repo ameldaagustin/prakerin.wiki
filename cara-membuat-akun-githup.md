@@ -59,10 +59,10 @@
 ![](https://1.bp.blogspot.com/-d7QTVIufyUA/X6PBWBEymTI/AAAAAAAABKE/8mbdlvSRlAQqUs5L9UGsSIBOezFAEFuMwCNcBGAsYHQ/s1349/m.png)
 
 16.Lalu ketiklah apa saja yang ingin kalian publish, jika sudah klik lah "save page".
-
-
+![](https://1.bp.blogspot.com/-KlqAoXwqzCA/X6PKjkZQHrI/AAAAAAAABKc/_dvFP-_hMPwvItwZCZ1oQg2hEy-TdhwRwCNcBGAsYHQ/s1232/o.png)
 17.inilah tampilan yang akan muncul.
 
+![](https://1.bp.blogspot.com/-BbJP2tQRYn0/X6PK3PFDNOI/AAAAAAAABKk/1QuoZSXIFAYDCcS0kwq2SQUpe44tlfZ8QCNcBGAsYHQ/s1339/p.png)
 
 18.Jika kalian ingin memberi link github kalian, kalian bisa kik "code", lalu klik gambar icon copy seperti yang sudah ditandai pada gambar dibawah.
 
@@ -71,8 +71,6 @@
 19.kodenya bisa di kirim melalui aplikasi apa saja dan bisa dibuka dengan cara klik linknya.
 
                                                                         SELESAI
-
-
 
 
 
