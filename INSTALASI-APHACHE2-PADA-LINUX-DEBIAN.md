@@ -62,6 +62,12 @@ Masukkan perintah ls -lah untuk menampilkan seluruh file.
 
 ![](https://1.bp.blogspot.com/-jIb4MvJqlaA/X7tpkCRd2YI/AAAAAAAABsY/zmZbzqxCnAonB7r-yhCAf8ZN4Xue2Y91QCNcBGAsYHQ/s782/12.png)
 
+13.kita bisa melihat isi file 000-default.conf dengan Perintah : cat 000-default.conf.
+
+![](https://1.bp.blogspot.com/-H5_0PtQRG0Y/X7tx4_kn3KI/AAAAAAAABsk/FYXxizgfI5olOa-yj2IA2_OUUpW6gwL0QCNcBGAsYHQ/s781/13.png)
+
+
+SELESAI
 
 
 
