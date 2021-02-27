@@ -8,13 +8,13 @@ RANGE merupakan rentang sel yang akan kamu evaluasi menurut kriteria. Sel diseti
 CRITERIA dalam bentuk angka, ekspresi, referensi sel, teks atau fungsi yang menentukan sel mana yang akan ditambahkan. Kriteria tes atau kriteria apapun yang mencakup simbol logika atau matematika harus disertakan dalam tanda kutip ganda("..."). Jika kriteria adalah numerik, maka tanda kutip ganda tidak dibutuhkan.
 SUM_RANGE (OPTIONAL) merupakan sel aktual yang ditambahkan, jika kamu ingin menambahkan sel yang lain dari yang sudah ditentukan dalam argumen rentang. Jika argumen SUM_RANGE dihilangkan, Excel menambahkan sel yang ditentukan dalam argumen range (sel yang sama dimana kriteria ditetapkan).
 
-=SUMIF(K2:K8;100) Rumus tersebut digunakan untuk menjumlahkan setiap sel yang bernilai 100 pada range K2:K8.
+=SUMIF(K2:K8,100) Rumus tersebut digunakan untuk menjumlahkan setiap sel yang bernilai 100 pada range K2:K8.
 
-=SUMIF(K2:K8;">"&100) Rumus tersebut digunakan untuk menjumlahkan setiap sel yang bernilai lebih dari 100 pada range K2:K8.
+=SUMIF(K2:K8,">"&100) Rumus tersebut digunakan untuk menjumlahkan setiap sel yang bernilai lebih dari 100 pada range K2:K8.
 
 Angka yang lebih dari 100 pada range K2:K8 adalah 200+300+200 = 700
 
-=SUMIF(K2:K8;"<"&100) Rumus tersebut digunakan untuk menjumlahkan setiap sel yang bernilai kurang dari 100 pada range K2:K8.
+=SUMIF(K2:K8,"<"&100) Rumus tersebut digunakan untuk menjumlahkan setiap sel yang bernilai kurang dari 100 pada range K2:K8.
 
 Gambar:
 
